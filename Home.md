@@ -1,11 +1,11 @@
-What is ParrotMod_Multi?
-========================
+# What is ParrotMod_Multi?
+
 
 This is a multi-device overlay for ParrotMod to produce flashable ZIPs for devices other than the Nexus 7.
 
 
-How do I add support for my device?
-========================
+# How do I add support for my device?
+
 
 1. Study these scripts to understand what's done where., They are fairly well self-documented.
 2. create new directory in the "devices" tree
